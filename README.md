@@ -55,7 +55,7 @@ The system calculates each member's net balance based on the total amount paid a
 
 The system generates a simplified list of transactions by matching debtors and creditors.
 
-Instead of settling every expense individually, SplitMate combines all expenses and calculates the final transfers.
+Instead of settling every expense individually, this system combines all expenses and calculates the final transfers.
 
 ### Data Storage
 
@@ -67,7 +67,7 @@ The backend prevents invalid inputs, including duplicate member names, invalid e
 
 ## 5. System Architecture
 
-SplitMate uses object-oriented programming (OOP) to organize its backend logic and separate it from the graphical user interface.
+This system uses object-oriented programming (OOP) to organize its backend logic and separate it from the graphical user interface.
 
 The backend consists of two main classes.
 
@@ -102,7 +102,7 @@ The backend consists of two main classes.
 
 ## 6. Settlement Algorithm
 
-SplitMate uses a greedy algorithm to reduce unnecessary financial transactions.
+This system uses a greedy algorithm to reduce unnecessary financial transactions.
 
 The algorithm follows these steps:
 
