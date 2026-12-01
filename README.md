@@ -235,7 +235,7 @@ Screenshots will be added after GUI integration.
 
 ## 13. Team Contributions
 
-### Backend Development
+### Backend Development - Lee jeonghoo
 
 - Object-oriented system design
 - Group and member management
@@ -245,12 +245,9 @@ Screenshots will be added after GUI integration.
 - JSON-based data management
 - Input validation
 
-### Frontend Development
+### Frontend Development - Ibroximov Temurbek
 
-- Graphical user interface design
-- User interaction and input forms
-- Backend integration
-- Display of settlement results
+
 
 ### Collaborative Work
 
