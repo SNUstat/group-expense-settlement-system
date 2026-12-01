@@ -2,11 +2,11 @@
 
 ## 1. Project Overview
 
-This is a Python-based group expense settlement application designed to simplify the process of managing shared expenses among multiple people.
+This system is a Python-based group expense settlement application designed to simplify the process of managing shared expenses among multiple people.
 
 When people travel, eat, or participate in group activities together, calculating individual expenses and determining who should pay whom can become complicated.
 
-this system solves this problem by providing flexible expense-splitting methods, automatic balance calculation, and a greedy settlement algorithm that reduces unnecessary transactions.
+This system solves this problem by providing flexible expense-splitting methods, automatic balance calculation, and a greedy settlement algorithm that reduces unnecessary transactions.
 
 ## 2. Project Objectives
 
@@ -267,6 +267,6 @@ Screenshots will be added after GUI integration.
 
 ## 15. Conclusion
 
-SplitMate demonstrates how object-oriented programming, data management, and greedy algorithms can be applied to solve a practical everyday problem.
+This sysyem demonstrates how object-oriented programming, data management, and greedy algorithms can be applied to solve a practical everyday problem.
 
-By combining flexible expense splitting with automated settlement calculation, SplitMate makes group expense management more convenient and efficient.
+By combining flexible expense splitting with automated settlement calculation, this system makes group expense management more convenient and efficient.
